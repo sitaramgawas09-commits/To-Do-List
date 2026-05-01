@@ -1,0 +1,237 @@
+
+body{
+     min-height: 100vh;
+    /* background-image:linear-gradient( 340deg,rgb(255, 255, 255) ,rgb(138, 138, 138),rgb(255, 255, 255)); */
+      padding: 22px;
+  border: 2px solid black;
+  animation: borderbox 10s infinite ease-in-out;
+  background-color: rgb(216, 212, 212);
+ 
+}
+
+
+
+.header1{
+    color: white;
+    background-color: aquamarine;
+        min-height: 100px;
+        width: 20%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    border: 2px none;
+    border-radius: 220px 0px 220px  ;
+    box-shadow: 0px 0px 20px black,
+               02px 0px 50px black;
+}
+
+.header2{
+    min-height: 110px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    border: 2px none;
+}
+
+
+.Button{
+    margin-top: 40px;
+  height: 50px;
+  width: 70px;
+  border: 2px none;
+  border-radius: 22px 2px 22px ;
+  box-shadow: 0px 0px 8px black,
+              0px 0px 15px black;   
+   background-color: aquamarine; 
+   text-align: center;
+   font-family: Arial;
+   font-weight: bolder;
+   text-shadow: 22px black;
+   color: white;          
+}
+
+button:active{
+    color: blue;
+}
+
+
+.content{
+padding: 22px;;
+    flex-direction: row;
+     justify-content: center;
+    justify-items:center;
+    align-items: center;
+     font-size:x-small;
+    
+}
+
+
+.cont1{
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    padding: 22px;
+    align-items: center;
+    width: 15%;
+    border: 2px none;
+    gap: 22px;
+    border-radius: 22px;
+    box-shadow: 0px 0px 20px black,
+                 0px 0px 20px black;
+                 background-color: aliceblue;
+
+}
+.input1{
+    border: 2px solid black;
+    margin-top: 20px;
+    border-radius: 9px;
+    height: 25px;
+    width: 70%;
+    text-align: center;
+    
+}
+
+
+.par{
+     border: 2px solid black;
+     width: 100%;
+     height: 100px;
+    list-style-type: disc;
+     font-size: large;
+      overflow-y: auto;   
+    overflow-x:hidden; 
+    word-wrap: break-word; 
+ 
+     
+}
+
+.submit{
+border: 2px none;
+  border-radius: 22px 2px 22px ;
+  box-shadow: 0px 0px 8px black,
+              0px 0px 5px black;   
+   background-color: aquamarine; 
+   text-align: center;
+   font-family: Arial;
+   font-weight: 900;
+
+   color: white; 
+}
+
+
+.delbtn{
+border: 2px none;
+  border-radius: 22px 2px 22px ;
+  box-shadow: 0px 0px 8px black,
+              0px 0px 5px black;   
+   background-color: aquamarine; 
+   text-align: center;
+   font-family: Arial;
+   font-weight: 900;
+   color: white;
+
+}
+
+.deletenode{
+border: 2px none;
+  border-radius: 22px 2px 22px ;
+  box-shadow: 0px 0px 8px black,
+              0px 0px 5px black;   
+   background-color: aquamarine; 
+   text-align: center;
+   font-family: Arial;
+   color: rgb(255, 0, 0);
+   width: 30px;
+}
+
+.buttonbox{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.divbox{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    min-height: 109px;
+   
+  padding: 30px;
+}
+
+@keyframes rotate {
+    0%{
+        transform: rotateZ(0);
+    }
+    100%{
+           transform: perspective(40px);
+        transform: rotateZ(360deg);
+    }
+}
+
+/* @keyframes borderbox {
+    0%{
+        box-shadow: 0px 0px 20px black,
+                    0px 0px 20px black,
+                    inset 0px 0px 33px black ;
+    }
+     25%{
+         box-shadow: 0px 0px 20px black,
+                    0px 0px 20px black,
+                    inset 40px 0px 50px rgb(255, 4, 4) ;
+     }
+
+     50%{
+        box-shadow: 20px 0px 20px black,
+                    50px 0px 50px black,
+                    inset 0px 0px 33px black ;
+     }
+     75%{
+         box-shadow: 0px 0px 20px black,
+                    0px 0px 20px black,
+                    inset 50px 0px 50px rgb(255, 0, 0) ;
+     }
+
+     100%{
+          box-shadow: 0px 0px 20px black,
+                    0px 0px 20px black,
+                    inset 50px 0px 50px rgb(0, 0, 0) ;
+     }
+} */
+
+
+th{
+    border: 2px solid black;
+}
+
+td{
+    border: 2px solid black;
+}
+
+.button{
+    background-color: rgb(13, 206, 142);
+   border-radius: 22px;
+}
+
+.button:hover{
+    box-shadow:0px 0px 2px black,
+                0px 0px 2px black;
+
+}
+
+.Title{
+    border: 2px solid black;
+     height: 25px;
+    width: 70%;
+    text-align: center;
+    border-radius: 22px;
+
+}
